@@ -1,0 +1,18 @@
+[project]
+name = "stock-ml-agent"
+version = "0.1.0"
+description = "Agent local de prédiction de tendance J+1 pour SPY et QQQ"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "mistralai-agents==1.2.1",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "yfinance>=0.2.40",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

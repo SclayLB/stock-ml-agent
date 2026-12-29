@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 3,
+  "kind": "agent",
+  "name": "stock-ml-agent",
+  "modules": []
+}
